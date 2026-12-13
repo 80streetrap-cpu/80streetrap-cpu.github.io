@@ -1,1 +1,18 @@
-[{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"io.github.app_80streetrap_cpu.twa","sha256_cert_fingerprints":["C3:A9:3E:D6:12:78:F4:FC:D9:A3:43:19:A4:02:1E:69:0A:68:AB:39:C7:79:19:10:4E:41:5A:D6:6B:F7:FB:18"]}},{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"com.coposujo.app","sha256_cert_fingerprints":["3D:8C:51:D2:A3:34:54:0A:63:99:CF:BE:FA:D3:D9:B2:CC:63:09:62:AA:BF:07:36:DA:90:1F:94:46:71:7E:25"]}}]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.app_80streetrap_cpu.twa",
+      "sha256_cert_fingerprints": ["C3:A9:3E:D6:12:78:F4:FC:D9:A3:43:19:A4:02:1E:69:0A:68:AB:39:C7:79:19:10:4E:41:5A:D6:6B:F7:FB:18"]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.coposujo.app",
+      "sha256_cert_fingerprints": ["B3:D2:8C:C1:13:6D:FE:65:DA:15:5B:09:00:41:BA:E3:75:80:00:73:05:9D:3D:6A:E5:53:19:6F:B9:BB:A9:7B"]
+    }
+  }
+]
